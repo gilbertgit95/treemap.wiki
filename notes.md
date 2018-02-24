@@ -1,1 +1,0 @@
-if you want to, feel free to contact or get in touch with me if there are bugs, or features you want to be added.
