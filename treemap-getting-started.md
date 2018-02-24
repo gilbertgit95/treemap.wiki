@@ -1,18 +1,105 @@
-# Hi there :)
+_Hi there :)_
 
 _hope this library will be helpful to your project._
 
 ***
 
-## example images on action
-![equal boxes partitioning](https://drive.google.com/open?id=1_m9gB2U-doJ7VIRj9AMlqPPpld_k1zeN/treemap_1.png)
-![value based box partitioning](https://drive.google.com/open?id=1_m9gB2U-doJ7VIRj9AMlqPPpld_k1zeN/treemap_3.png)
-![tips appear on too small boxes](https://drive.google.com/open?id=1_m9gB2U-doJ7VIRj9AMlqPPpld_k1zeN/treemap_3.png)
-![linking the library](https://drive.google.com/open?id=1_m9gB2U-doJ7VIRj9AMlqPPpld_k1zeN/treemap_3.png)
-
-
-***
-
 ## getting started
 
-## notes:
+**first:**
+
+   _link the library on your html_
+
+   `<script type="text/javascript" src="lib/treemap.js"></script>`
+
+**second:**
+
+   _create element where you want the image generated to placed_
+
+   _**note**: id is a must!_
+  
+   `<div id="treemap"></div>`
+
+**third:**
+
+  _initiate the lib with data_
+
+  _this will automatically insert elements and generate the initial data_
+
+  _**note**: id of element, array of data, width, height, partitioning type is a must!_
+
+    // create treemap instance
+     var myTree = new Treemap();
+
+     // initiate treemap data
+         myTree.init(
+            container_id,
+             width,
+             height,
+             arry_of_data,
+             isEqual
+         );`
+
+  `var container_id = 'treemap',
+
+      width = 1000,
+
+      height = 500,
+
+      isEqual = true,
+
+      arry_of_data = [
+
+        {
+
+          label: 'one'
+
+          value: 2,
+
+          captions: ['good', 'bad', 'mixin'],
+
+          color: 'gray'
+
+        },
+
+        {
+
+          label: 'one',
+
+          value: 3,
+
+          captions: ['good', 'bad', 'mixin'],
+
+          color: 'gray'
+
+        }
+
+      ];
+
+     // create treemap instance
+
+     var myTree = new Treemap();
+     
+     // initiate treemap data
+
+         myTree.init(
+
+            container_id,
+
+             width,
+
+             height,
+
+             arry_of_data,
+
+             isEqual
+
+         );`
+   
+
+
+
+     
+  
+  
+
