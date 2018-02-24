@@ -28,27 +28,27 @@ _hope this library will be helpful to your project._
 
   _**note**: id of element, array of data, width, height, partitioning type is a must!_
 
-    // create treemap instance
-     var myTree = new Treemap();
+     `var myTree = new Treemap();`
 
-     // initiate treemap data
-         myTree.init(
-            container_id,
-             width,
-             height,
-             arry_of_data,
-             isEqual
-         );`
+         `myTree.init( container_id, width, height, arry_of_data, isEqual);`
 
-  `var container_id = 'treemap',
 
-      width = 1000,
+  _initiation above is enough to generate the treemap_
 
-      height = 500,
+  _but the format of data should follow the below structure_
 
-      isEqual = true,
+  _heres the complete example:_
 
-      arry_of_data = [
+
+     `var container_id = 'treemap',
+
+        width = 1000,
+
+        height = 500,
+
+        isEqual = true,
+
+        arry_of_data = [
 
         {
 
@@ -96,6 +96,7 @@ _hope this library will be helpful to your project._
 
          );`
    
+ **hope this helps :) thanks**
 
 
 
