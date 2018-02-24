@@ -14,7 +14,7 @@ _hope this library will be helpful to your project._
 
 **second:**
 
-   _create element where you want the image generated to placed_
+   _create element where you want the image generated to be placed_
 
    _**note**: id is a must!_
   
@@ -24,7 +24,7 @@ _hope this library will be helpful to your project._
 
   _initiate the lib with data_
 
-  _this will automatically insert elements and generate the initial data_
+  _this will automatically insert elements and generate the initial image_
 
   _**note**: id of element, array of data, width, height, partitioning type is a must!_
 
@@ -33,7 +33,7 @@ _hope this library will be helpful to your project._
          `myTree.init( container_id, width, height, arry_of_data, isEqual);`
 
 
-  _initiation above is enough to generate the treemap_
+  _the init above is enough to generate the treemap_
 
   _but the format of data should follow the below structure_
 
