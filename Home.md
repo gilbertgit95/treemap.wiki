@@ -10,7 +10,7 @@
 
   * offset elements
 
-## _example screenshots_
+### _example screenshots_
 
   * equal partitioning
 
